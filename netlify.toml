@@ -1,6 +1,6 @@
 [build]
-  command = "npm run build"
-  publish = "dist/client"
+  command = "npm run build:spa"
+  publish = "dist"
 
 [[redirects]]
   from = "/*"
@@ -8,4 +8,4 @@
   status = 200
 
 [build.environment]
-  NODE_VERSION = "22"
+  NODE_VERSION = "20"
