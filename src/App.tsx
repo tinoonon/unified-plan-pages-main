@@ -485,10 +485,17 @@ function CountdownTimer() {
 
 function App() {
   const [showUpsellModal, setShowUpsellModal] = React.useState(false);
+  const videoRef = React.useRef<HTMLVideoElement>(null);
 
   const handleBasicPlanClick = (e: React.MouseEvent) => {
     e.preventDefault();
     setShowUpsellModal(true);
+  };
+
+  const handleVideoPlay = () => {
+    if (videoRef.current) {
+      videoRef.current.muted = false;
+    }
   };
 
   return (
@@ -574,6 +581,7 @@ function App() {
           }}
         >
           <video
+            ref={videoRef}
             className="w-full h-auto block bg-black"
             src={ASSETS.videoMp4}
             poster={ASSETS.videoPoster}
@@ -582,6 +590,7 @@ function App() {
             loop
             playsInline
             preload="metadata"
+            onPlay={handleVideoPlay}
           />
         </div>
       </section>
