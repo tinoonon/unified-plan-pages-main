@@ -178,7 +178,7 @@ function PlanCard({
             <span className="text-lg mt-2 text-white/70">R$</span>
             <span
               className="text-6xl font-bold tracking-tight"
-              style={{ ...fontDisplay, color: highlight ? PINK : "#fff" }}
+              style={{ ...fontDisplay, color: "#fff" }}
             >
               {price}
             </span>
@@ -426,7 +426,7 @@ function CountdownTimer() {
         >
           <span
             className="text-4xl md:text-5xl font-bold tracking-tight"
-            style={{ ...fontDisplay, color: PINK }}
+            style={{ ...fontDisplay, color: "#fff" }}
           >
             {formatNumber(timeLeft.hours)}
           </span>
@@ -448,7 +448,7 @@ function CountdownTimer() {
         >
           <span
             className="text-4xl md:text-5xl font-bold tracking-tight"
-            style={{ ...fontDisplay, color: PINK }}
+            style={{ ...fontDisplay, color: "#fff" }}
           >
             {formatNumber(timeLeft.minutes)}
           </span>
@@ -470,7 +470,7 @@ function CountdownTimer() {
         >
           <span
             className="text-4xl md:text-5xl font-bold tracking-tight"
-            style={{ ...fontDisplay, color: PINK }}
+            style={{ ...fontDisplay, color: "#fff" }}
           >
             {formatNumber(timeLeft.seconds)}
           </span>
